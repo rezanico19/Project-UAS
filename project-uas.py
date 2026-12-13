@@ -381,7 +381,7 @@ def ringkas_cfg(c, sup):
 if menu == "Dashboard":
     header()
     if nama == NAMA_DEFAULT or nim == NIM_DEFAULT:
-        st.warning("Isi Nama, NIM, dan Kelas Anda di sidebar (atau ubah konstanta di bagian atas app.py).")
+        st.warning("Isi Nama, NIM, dan Kelas Anda di sidebar.")
     st.subheader(f"{nama} | {nim}")
     st.caption(f"Kelas: {kelas} | Anggota: {kelompok} | Studi kasus: Komputer Gaming | "
                f"Workload: {workload} | Anggaran: {rp(anggaran)} | Skenario: {label_skenario}")
